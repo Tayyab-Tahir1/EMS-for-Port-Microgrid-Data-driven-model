@@ -34,3 +34,7 @@ Install the required packages (you may create a `requirements.txt` based on thes
 
 ```bash
 pip install -r requirements.txt
+```
+
+This will install the dependencies required to run the training and validation
+scripts included in this repository.

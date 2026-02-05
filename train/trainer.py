@@ -111,6 +111,8 @@ def train_ppo(env, agent, episodes):
             total_reward = 0
             policy_losses = []
             value_losses = []
+            policy_loss = 0
+            value_loss = 0
             soc_values = []
             total_bill = 0
             total_sell = 0
